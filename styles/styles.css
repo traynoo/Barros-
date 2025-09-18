@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root {
+    --background-color: #00030C;
+    --principal-fontcolor: #ffffff;
+    --achor--color1: #167BF7;
+    --mini-explain-color: #C0C0C0;
+    --hover-link: #005dce;
+    --hover-second-link: #c0c0c018;
+
+    --principal-font:"Rubik", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    box-sizing: border-box;
+    background-color: var(--background-color);
+}
+
+.content {
+    color: var(--principal-fontcolor);
+    background-image: url("../assets/Background.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.container {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    align-items: center;
+}
+
+.content__combo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    text-align: center;
+}
+
+.content__combo__title {
+    width: 90%;
+    font-family: var(--principal-font);
+    font-weight: 700;
+}
+
+.content__combo__image {
+    width: 60%;
+}
+
+.content__combo__link {
+    background-color: var(--achor--color1);
+    border: 2px solid var(--achor--color1);
+    padding: 1rem 10rem;
+    border-radius: 10px;
+    font-weight: 400;
+    text-decoration: none;
+    color: var(--principal-fontcolor);
+    font-family: var(--principal-font);
+    width: 35%;
+}
+
+.content__combo__link:hover {
+    background-color: var(--hover-link);
+    border: 2px solid var(--hover-link);
+}
+
+.second__anchor {
+    border: 2px solid #ffff;
+    background-color: transparent;
+}
+
+.second__anchor:hover {
+    background-color: var(--hover-second-link);
+    border: 2px solid #ffff;
+}
+
+.content__aviso {
+    font-family: var(--principal-font);
+    color: var(--mini-explain-color);
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+.secundario {
+    margin: 0 7rem;
+    justify-items: center;
+}
+
+.secundario__titulo {
+    font-family: var(--principal-font);
+    font-weight: 700;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.secundario__descricao {
+    font-family: var(--principal-font);
+    font-size: 1rem;
+    font-weight: 300;
+    width: 80%;
+    color: var(--mini-explain-color);
+    width: 100%;
+    margin-bottom: 3rem;
+}
+
+.secundario__image {
+    width: 75%;
+}
+
+
+.terciario__link {
+    padding: 1.2rem;
+    font-weight: 300;
+}
+
+.terciario__image {
+    width: 100%;
+}
+
+.dispositivos {
+    text-align: center;
+}
+
+.dispositivos__titulo {
+    font-family: var(--principal-font);
+    font-size: 2.5rem;
+}
+
+.dispositivos__lista {
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    list-style: none;
+    margin: 5rem 0 10rem 0;
+}
+
+.lista__item {
+    font-family: var(--principal-font);
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+
+.footer {
+    text-align: center;
+}
+
+.footer__lista {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer__lista__items {
+    font-family: var(--principal-font);
+    list-style: none;
+    margin-top: 2rem;
+}
+
+.footer__ancora {
+    text-decoration: none;
+    color: var(--principal-fontcolor);
+    font-weight: 300;
+}
+
+.footer__ancora:hover {
+    color: #c5c5c5e1;
+}
+
+.footer__texto {
+    font-family: var(--principal-font);
+    color: var(--mini-explain-color);
+    font-weight: 300;
+    margin: 2rem 10rem;
+}
+
+.footer__texto__secundario {
+    margin-bottom: 7rem;
+}
